@@ -42,9 +42,9 @@ Place your FASTA files in the same directory as the script.
 
 Run the script:
 
-bash
-Copy code
-python hydrophobicity_plotter.py
+
+
+python hyplt.py
 If multiple FASTA files are detected, you will be prompted to select which files to process.
 
 You can choose individual files by number or type all to select all files.
